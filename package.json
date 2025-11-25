@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "mb-store",
   "private": true,
   "scripts": {
     "build": "turbo run build",
